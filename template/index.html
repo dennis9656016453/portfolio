@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dennis A.S — Python Full Stack Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f8f6;--card:#fff;--tx:#14221a;--mut:#5b6b61;--ac:#0c8a4b;--bd:#dbe4de;--code:#0f1d15;--codetx:#8cf0b4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b120e;--card:#121c16;--tx:#e6f0ea;--mut:#8fa397;--ac:#3ddc84;--bd:#223229;--code:#070c09;--codetx:#8cf0b4}}
+:root[data-theme="dark"]{--bg:#0b120e;--card:#121c16;--tx:#e6f0ea;--mut:#8fa397;--ac:#3ddc84;--bd:#223229;--code:#070c09;--codetx:#8cf0b4}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--ac)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:18px;justify-content:center;padding:12px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd);flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--mut);font-size:14px}nav a:hover{color:var(--ac)}
+section{max-width:900px;margin:0 auto;padding:56px 20px}
+h2{font-size:26px;margin:0 0 20px}h2::before{content:"// ";color:var(--ac);font-family:ui-monospace,Menlo,monospace}
+.hero{padding-top:70px}
+.hi{font-family:ui-monospace,Menlo,monospace;color:var(--ac);margin:0}
+h1{font-size:clamp(38px,8vw,64px);line-height:1.1;margin:6px 0}
+.role{font-size:20px;color:var(--mut);margin:0 0 24px}
+.term{background:var(--code);color:var(--codetx);border-radius:12px;padding:16px 18px;font:14px/1.7 ui-monospace,Menlo,monospace;min-height:150px;overflow-x:auto;white-space:pre-wrap}
+.term .p{color:#6fa88a}.cur{display:inline-block;width:8px;height:15px;background:var(--codetx);vertical-align:-2px;animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+.btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.btn{padding:10px 20px;border-radius:10px;text-decoration:none;border:1px solid var(--ac);color:var(--ac);font-weight:600}
+.btn.f{background:var(--ac);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:6px 0;color:var(--mut);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{font:12px ui-monospace,Menlo,monospace;padding:3px 10px;border-radius:99px;border:1px solid var(--bd);color:var(--ac)}
+.skill{margin:0 0 14px}.skill div{display:flex;justify-content:space-between;font-size:14px}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;margin-top:4px}
+.bar i{display:block;height:100%;width:0;background:var(--ac);border-radius:9px;transition:width 1.2s ease}
+.tl{border-left:2px solid var(--ac);padding-left:20px;margin-left:6px}
+.tl small{color:var(--ac);font-family:ui-monospace,Menlo,monospace}
+.stat{font-family:ui-monospace,Menlo,monospace;color:var(--mut);font-size:14px}
+footer{text-align:center;padding:30px 20px 50px;color:var(--mut);font-size:14px}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav><a href="#top">home</a><a href="#about">about</a><a href="#skills">skills</a><a href="#work">experience</a><a href="#projects">projects</a><a href="#contact">contact</a></nav>
+
+<section class="hero" id="top">
+<p class="hi">Hello, world! I’m</p>
+<h1>Dennis A.S</h1>
+<p class="role">Python Full Stack Developer · Kerala, India</p>
+<div class="term" id="term" aria-label="Terminal intro"></div>
+<div class="btns"><a class="btn f" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a><a class="btn" href="https://github.com/dennis9656016453" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/in/dennis-a-s-80a4a8373/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+</section>
+
+<section id="about" class="reveal">
+<h2>about</h2>
+<p>I’m a BSc IT graduate who loves turning ideas into working web apps. I build with Python and Django, practise CRUD, authentication, databases and responsive interfaces, and I’m always picking up something new — including React. I’m looking to grow as a developer and contribute to meaningful projects.</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">REST API</span><span class="tag">MySQL</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Git</span><span class="tag">React (learning)</span></div>
+</section>
+
+<section id="skills" class="reveal">
+<h2>skills</h2>
+<div class="grid">
+<div>
+<div class="skill"><div><span>Python</span></div><div class="bar"><i data-w="85"></i></div></div>
+<div class="skill"><div><span>Django</span></div><div class="bar"><i data-w="80"></i></div></div>
+<div class="skill"><div><span>MySQL / SQL</span></div><div class="bar"><i data-w="75"></i></div></div>
+</div>
+<div>
+<div class="skill"><div><span>HTML5 &amp; CSS3</span></div><div class="bar"><i data-w="80"></i></div></div>
+<div class="skill"><div><span>REST API</span></div><div class="bar"><i data-w="65"></i></div></div>
+<div class="skill"><div><span>Git &amp; GitHub</span></div><div class="bar"><i data-w="70"></i></div></div>
+</div>
+</div>
+</section>
+
+<section id="work" class="reveal">
+<h2>experience</h2>
+<div class="tl">
+<small>June 2026 — Present</small>
+<h3 style="margin:2px 0">Python Full Stack Developer · SMEC Technologies, Kochi</h3>
+<p style="color:var(--mut)">Building hands-on experience in backend logic with Python and Django, database work with MySQL and the Django ORM, and web features using HTML and CSS.</p>
+</div>
+<div class="tl" style="margin-top:26px">
+<small>2023 — 2026</small>
+<h3 style="margin:2px 0">BSc Information Technology · Nirmala College of Arts and Science</h3>
+<p style="color:var(--mut)">Chalakudy, Thrissur. Also certified in Front-end Application Development with React (ICT Academy of Kerala).</p>
+</div>
+</section>
+
+<section id="projects" class="reveal">
+<h2>projects</h2>
+<div class="grid">
+<div class="card"><h3>🅿️ ParkEasy</h3><p>Smart parking management system (ongoing). Drivers search for free spaces and view details; owners add, update and manage listings. Separate login roles for each.</p><div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">MySQL</span><span class="tag">HTML/CSS</span></div></div>
+<div class="card"><h3>🩸 Edudonor</h3><p>College blood donation portal that connects people who need blood with willing donors in the campus community.</p><div class="tags"><span class="tag">Web Development</span></div></div>
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>contact</h2>
+<p>Open to connecting with developers and organisations. Say hello!</p>
+<div class="btns"><a class="btn f" href="mailto:asdennis2005@gmail.com">asdennis2005@gmail.com</a><a class="btn" href="https://github.com/dennis9656016453" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/in/dennis-a-s-80a4a8373/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+<p class="stat" style="margin-top:18px">Languages: English · Malayalam · Hindi</p>
+</section>
+<footer>Built with curiosity · © 2026 Dennis A.S</footer>
+
+<script>
+(function(){
+var lines=[["$ whoami","dennis — python full stack developer"],["$ cat stack.txt","Python | Django | MySQL | HTML | CSS | REST | Git"],["$ ./status","building ParkEasy... open to opportunities"]];
+var el=document.getElementById('term'),out='';
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function render(cur){el.innerHTML=out+(cur||'')+'<span class="cur"></span>'}
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){lines.forEach(function(l){out+='<span class="p">'+esc(l[0])+'</span>\n'+esc(l[1])+'\n'});render();}
+else{var li=0,ci=0;(function type(){
+ if(li>=lines.length){render();return}
+ var c=lines[li][0];
+ if(ci<=c.length){render('<span class="p">'+esc(c.slice(0,ci))+'</span>');ci++;setTimeout(type,55)}
+ else{out+='<span class="p">'+esc(c)+'</span>\n'+esc(lines[li][1])+'\n';li++;ci=0;setTimeout(type,450)}
+})();}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');e.target.querySelectorAll('.bar i').forEach(function(b){b.style.width=b.dataset.w+'%'})}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(s){io.observe(s)});
+})();
+</script>
+</body>
+</html>
